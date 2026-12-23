@@ -1,0 +1,7 @@
+read_after_ns,wrong_readings,out_of,expected,pass_fail
+0.5,30,240,some,PASS
+1.5,28,240,some,PASS
+2.5,24,240,some,PASS
+3.5,0,240,none,PASS
+4.5,0,240,none,PASS
+5.5,0,240,none,PASS

@@ -1,0 +1,40 @@
+SWYNEX Task 4 - functional simulation log
+Results folder: output/delay-model
+[PRACTICE] expected_output from file vs output of the module
+  T01  reset=0 enable=0 input_a=0 input_b=0  expected=0 observed=0  PASS
+  T02  reset=0 enable=0 input_a=0 input_b=1  expected=0 observed=0  PASS
+  T03  reset=0 enable=0 input_a=1 input_b=0  expected=0 observed=0  PASS
+  T04  reset=0 enable=0 input_a=1 input_b=1  expected=0 observed=0  PASS
+  T05  reset=0 enable=1 input_a=0 input_b=0  expected=0 observed=0  PASS
+  T06  reset=0 enable=1 input_a=0 input_b=1  expected=0 observed=0  PASS
+  T07  reset=0 enable=1 input_a=1 input_b=0  expected=0 observed=0  PASS
+  T08  reset=0 enable=1 input_a=1 input_b=1  expected=1 observed=1  PASS
+  T09  reset=1 enable=0 input_a=0 input_b=0  expected=0 observed=0  PASS
+  T10  reset=1 enable=0 input_a=0 input_b=1  expected=0 observed=0  PASS
+  T11  reset=1 enable=0 input_a=1 input_b=0  expected=0 observed=0  PASS
+  T12  reset=1 enable=0 input_a=1 input_b=1  expected=0 observed=0  PASS
+  T13  reset=1 enable=1 input_a=0 input_b=0  expected=0 observed=0  PASS
+  T14  reset=1 enable=1 input_a=0 input_b=1  expected=0 observed=0  PASS
+  T15  reset=1 enable=1 input_a=1 input_b=0  expected=0 observed=0  PASS
+  T16  reset=1 enable=1 input_a=1 input_b=1  expected=0 observed=0  PASS
+  16 of 16 rows match
+[SYNTHETIC] invalid records must be rejected, not repaired
+  S01  reset=0 enable=1 input_a=1 input_b=<empty>  expected=INVALID_MISSING:input_b observed=INVALID_MISSING:input_b  PASS
+  S02  reset=<empty> enable=1 input_a=1 input_b=1  expected=INVALID_MISSING:reset observed=INVALID_MISSING:reset  PASS
+  S03  reset=0 enable=2 input_a=1 input_b=1  expected=INVALID_VALUE:enable observed=INVALID_VALUE:enable  PASS
+  S04  reset=0 enable=1 input_a=X input_b=1  expected=INVALID_VALUE:input_a observed=INVALID_VALUE:input_a  PASS
+  4 of 4 records handled as expected
+[TRANSITION] every change between two input combinations (reset enable a b)
+  240 of 240 transitions match
+[UNKNOWN] x on a module input
+  reset=0 enable=1 input_a=1 input_b=x  expected=x observed=x  PASS
+  reset=x enable=1 input_a=1 input_b=1  expected=x observed=x  PASS
+  reset=1 enable=x input_a=x input_b=x  expected=0 observed=0  PASS
+[COVERAGE]
+  input combinations 16 of 16, transitions 240 of 240, output seen at 0: yes, at 1: yes
+[TEMPLATE] validation-template.csv, completed
+  T01  Normal input            PASS
+  T02  Missing or empty input  PASS
+  T03  Constraint violation    PASS
+CHECKS 263 run, 0 failed
+OVERALL PASS

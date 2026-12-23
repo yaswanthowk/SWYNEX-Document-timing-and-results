@@ -1,0 +1,9 @@
+input,output_edge,cells_in_path,expected_ns,observed_ns,pass_fail
+reset,rising,3,3,3,PASS
+reset,falling,3,3,3,PASS
+enable,rising,3,3,3,PASS
+enable,falling,3,3,3,PASS
+input_a,rising,2,2,2,PASS
+input_a,falling,2,2,2,PASS
+input_b,rising,1,1,1,PASS
+input_b,falling,1,1,1,PASS

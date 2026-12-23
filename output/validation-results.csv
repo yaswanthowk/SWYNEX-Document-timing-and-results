@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,16 of 16 practice rows match expected_output,16 of 16 practice rows match expected_output,PASS,output/practice-data-results.csv; output/simulation-log.txt [PRACTICE]
+T02,Missing or empty input,S01=INVALID_MISSING:input_b; S02=INVALID_MISSING:reset,S01=INVALID_MISSING:input_b; S02=INVALID_MISSING:reset,PASS,output/synthetic-results.csv rows S01 and S02; output/simulation-log.txt [SYNTHETIC]
+T03,Constraint violation,S03=INVALID_VALUE:enable; S04=INVALID_VALUE:input_a,S03=INVALID_VALUE:enable; S04=INVALID_VALUE:input_a,PASS,output/synthetic-results.csv rows S03 and S04; output/simulation-log.txt [SYNTHETIC]

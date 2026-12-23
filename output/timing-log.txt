@@ -1,0 +1,23 @@
+SWYNEX Task 4 - timing study log
+Assumed model: 1 ns per cell, no wire delay. Not signoff timing.
+[PATHS] delay from each input to the output
+  reset -> out rising   cells=3 expected=3 ns observed=3 ns  PASS
+  reset -> out falling  cells=3 expected=3 ns observed=3 ns  PASS
+  enable -> out rising   cells=3 expected=3 ns observed=3 ns  PASS
+  enable -> out falling  cells=3 expected=3 ns observed=3 ns  PASS
+  input_a -> out rising   cells=2 expected=2 ns observed=2 ns  PASS
+  input_a -> out falling  cells=2 expected=2 ns observed=2 ns  PASS
+  input_b -> out rising   cells=1 expected=1 ns observed=1 ns  PASS
+  input_b -> out falling  cells=1 expected=1 ns observed=1 ns  PASS
+[SETTLING] all changes between two input combinations
+  240 changes, final output correct in all: PASS
+  slowest settling expected=3 ns observed=3 ns, margin before the 5 ns read=2 ns
+  changes with a glitch: 13 of 240 (listed in output/glitches.csv)
+[SAMPLING] wrong readings if the output is read too early
+  read after 0.5 ns: 30 of 240 wrong, expected some  PASS
+  read after 1.5 ns: 28 of 240 wrong, expected some  PASS
+  read after 2.5 ns: 24 of 240 wrong, expected some  PASS
+  read after 3.5 ns: 0 of 240 wrong, expected none  PASS
+  read after 4.5 ns: 0 of 240 wrong, expected none  PASS
+  read after 5.5 ns: 0 of 240 wrong, expected none  PASS
+TIMING STUDY PASS

@@ -1,0 +1,7 @@
+field,example,meaning_or_unit
+case_id,T01,Synthetic identifier; preserve as text
+reset,0,Reset; fictional practice value
+enable,0,Enable; fictional practice value
+input_a,0,Input a; fictional practice value
+input_b,0,Input b; fictional practice value
+expected_output,0,Expected output; fictional practice value

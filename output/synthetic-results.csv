@@ -1,0 +1,5 @@
+case_id,reset,enable,input_a,input_b,expected_result,observed_result,pass_fail
+S01,0,1,1,,INVALID_MISSING:input_b,INVALID_MISSING:input_b,PASS
+S02,,1,1,1,INVALID_MISSING:reset,INVALID_MISSING:reset,PASS
+S03,0,2,1,1,INVALID_VALUE:enable,INVALID_VALUE:enable,PASS
+S04,0,1,X,1,INVALID_VALUE:input_a,INVALID_VALUE:input_a,PASS
